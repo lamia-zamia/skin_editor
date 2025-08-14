@@ -1,0 +1,6 @@
+<Mod
+	name="Native Skin Editor"
+	description=""
+	tags="player characters"
+	dont_upload_files="readme.md|.gitignore"
+	dont_upload_folders="showcase" />
